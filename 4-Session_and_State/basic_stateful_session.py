@@ -44,7 +44,7 @@ runner = Runner(
     session_service = session_service,
 )
 
-# Send a new message to the agent within the session
+# content is a message that we want to send to the agent within the session
 new_message = types.Content(
     role="user", parts=[types.Part(text="What is Abi's favorite TV show?")]
 )
